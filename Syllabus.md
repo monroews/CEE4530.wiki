@@ -1,5 +1,5 @@
 
-[1 Laboratory Safety](https://github.com/monroews/CEE4530/blob/master/website/docx/1%20Laboratory%20Safety.docx)
+[1 Laboratory Safety](../blob/master/website/docx/1%20Laboratory%20Safety.docx)
 
 | Date |Day | Topic | Files|[Lab reports] | 
 |---|---|---|---|---|
