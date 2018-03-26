@@ -10,10 +10,11 @@ Gravity powered aerators use either water falling through air (with lots of spla
 
 
 # Nutrient removal project (NRP)
-The NRP is an opportunity to design and build a sequencing batch reactor for treatment of wastewater. The NRP integrates what you learned about aeration with the use of states in ProCoDA to cycle a sequencing batch reactor through fill, aerate, settle, and drain.
+The NRP is an opportunity to design and build a sequencing batch reactor for treatment of wastewater. The NRP integrates what you learned about aeration with the use of states in ProCoDA to cycle a sequencing batch reactor through fill, aerate, settle, and drain. We will use a synthetic waste with known chemical oxygen demand and thus it will be possible to compare the measured oxygen consumption with the amount of waste water (and corresponding oxygen demand) that is treated.
 
 # Coagulant
 Coagulant nanoparticles stick to flocculator walls and 
 
 # Rapid sand filtration plant and pretreatment
+The big mystery for surface water treatment plants is what physical process is actually controlling the turbidity of the treated water. AguaClara researchers have repeatedly obtained results that are consistent with the hypothesis that  
 Design and build a direct rapid sand filtration system to treat water with a turbidity of approximately 5 NTU.
