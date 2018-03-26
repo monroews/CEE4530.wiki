@@ -15,5 +15,5 @@ The NRP is an opportunity to design and build a sequencing batch reactor for tre
 # Coagulant
 Coagulant nanoparticles stick to flocculator walls and 
 
-# Rapid sand filtration plant
-Design and build a rapid sand filtration
+# Rapid sand filtration plant and pretreatment
+Design and build a direct rapid sand filtration system to treat water with a turbidity of approximately 5 NTU.
