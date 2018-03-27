@@ -1,5 +1,5 @@
 
-[1 Laboratory Safety](../blob/master/website/docx/1%20Laboratory%20Safety.docx)
+[1 Laboratory Safety](../blob/master/website/docx/1_Laboratory_Safety.docx)
 
 | Date |Day | Topic | Files|[Lab reports] | 
 |---|---|---|---|---|
