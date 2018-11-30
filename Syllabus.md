@@ -1,49 +1,49 @@
-| Date |Day | Topic | Files|[Lab reports] | 
-|---|---|---|---|---|
-| 01/24 |W |  [1 Laboratory Safety](https://github.com/monroews/CEE4530/raw/master/website/docx/1 Laboratory Safety.docx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/1 Laboratory Safety.pdf] | [Atom and Python Tutorial|https://github.com/AguaClara/aguaclara_tutorial/wiki] (start now) | 
-| 01/26 |F |  [Course Overview|http://courses.cit.cornell.edu/cee4530/pptx/Course Overview.pptx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/Course Overview.pdf] |  | 
-| 01/29 |M |  [Laboratory Measurements|http://courses.cit.cornell.edu/cee4530/pptx/Laboratory Measurements.pptx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/Laboratory Measurements.pdf] | [Team formation|https://goo.gl/forms/DK74EEAJFkQBToCY2] | 
-| 01/31 |W |  [2 Laboratory Measurements|http://courses.cit.cornell.edu/cee4530/docx/2 Laboratory Measurements.docx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/2 Laboratory Measurements.pdf] | [Lab Data Sheet|http://courses.cit.cornell.edu/cee4530/data/Datasheet.xlsx] | 
-| 02/02 |F |  [Acid Rain|http://courses.cit.cornell.edu/cee4530/pptx/Acid Rain.pptx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/Acid Rain.pdf] | [Python Tutorial|https://github.com/monroews/CEE4530/blob/master/PythonTutorial.md] | 
-| 02/05 |M |  [Acid Rain|http://courses.cit.cornell.edu/cee4530/pptx/Acid Rain.pptx] |   |  | 
-| 02/07 |W |  [3 Acid Rain|http://courses.cit.cornell.edu/cee4530/docx/3 Acid Rain.docx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/3 Acid Rain.pdf] | Laboratory Measurements (done individually in data spreadsheet and atom) | 
-| 02/09 |F |  Acid Rain in review |   |  | 
-| 02/12 |M |  [Acid Rain|http://courses.cit.cornell.edu/cee4530/pptx/Acid Rain.pptx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/Acid Rain.pdf] |  | 
-| 02/14 |W |  [4 Acid Neutralizing Capacity|http://courses.cit.cornell.edu/cee4530/docx/4 Acid Neutralizing Capacity.docx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/4 Acid Neutralizing Capacity.pdf] | Acid Rain- | 
-| 02/16 |F |  work on Acid Rain and ANC lab |   |  | 
-| 02/19 |M |  Break |   |  | 
-| 02/21 |W |  [5 Reactor Characteristics|http://courses.cit.cornell.edu/cee4530/docx/5 Reactor Characteristics.docx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/5 Reactor Characteristics.pdf] | no prelab | 
-| 02/23 |F |  [Reactors|http://courses.cit.cornell.edu/cee4530/pptx/Reactors.pptx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/Reactors.pdf] |  | 
-| 02/26 |M |  [Reactors|http://courses.cit.cornell.edu/cee4530/pptx/Reactors.pptx] |   |  | 
-| 02/28 |W |  5 Reactor Characteristics |   | prelab for Reactor Characteristics | 
-| 03/02 |F |  [Reactors Reflections|http://courses.cit.cornell.edu/cee4530/pptx/Reactors Reflections.pptx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/Reactors Reflections.pdf] | Acid Rain and ANC+ | 
-| 03/05 |M |  [Reactors|http://courses.cit.cornell.edu/cee4530/pptx/Reactors.pptx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/Reactors.pdf] |  | 
-| 03/07 |W |  [5 Reactor Characteristics|http://courses.cit.cornell.edu/cee4530/docx/5 Reactor Characteristics.docx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/5 Reactor Characteristics.pdf] |  | 
-| 03/09 |F |  [Reactors Reflections|http://courses.cit.cornell.edu/cee4530/pptx/Reactors Reflections.pptx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/Reactors Reflections.pdf] |  | 
-| 03/12 |M |  [Gas Transfer|http://courses.cit.cornell.edu/cee4530/pptx/Gas Transfer.pptx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/Gas Transfer.pdf] | [Team evaluation|https://goo.gl/forms/yqJnbvx4l2HRaWD93] | 
-| 03/14 |W |  [6 Gas Transfer|http://courses.cit.cornell.edu/cee4530/docx/6 Gas Transfer.docx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/6 Gas Transfer.pdf] | prelab for Gas Transfer | 
-| 03/16 |F |  [Gas Transfer|http://courses.cit.cornell.edu/cee4530/pptx/Gas Transfer.pptx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/Gas Transfer.pdf] |  | 
-| 03/19 |M |  [Gas Transfer|http://courses.cit.cornell.edu/cee4530/pptx/Gas Transfer.pptx] |   | Reactors+ | 
-| 03/21 |W |  [6 Gas Transfer|http://courses.cit.cornell.edu/cee4530/docx/6 Gas Transfer.docx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/6 Gas Transfer.pdf] |  | 
-| 03/23 |F |  [Gas Transfer|http://courses.cit.cornell.edu/cee4530/pptx/Gas Transfer.pptx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/Gas Transfer.pdf] |  | 
-| 03/26 |M |  [Team Project Ideas|http://courses.cit.cornell.edu/cee4530/pptx/Team Project Ideas.pptx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/Team Project Ideas.pdf] |  | 
-| 03/28 |W |  Team project brainstorming |   | Gas Transfer+ | 
-| 03/30 |F |  Teams submit proposal |   | [Research Proposal] | 
-| 04/02 |M |  Spring break |   |  | 
-| 04/04 |W |  Spring break |   |  | 
-| 04/06 |F |  Spring break |   |  | 
-| 04/09 |M |  Scientific Method |   |  | 
-| 04/11 |W |  Team Research (meet in lab) |   |  | 
-| 04/13 |F |  Team Research (meet in lab) |   |  | 
-| 04/16 |M |  Team Research (meet in lab) |   |  | 
-| 04/17 |T |  Team Research (meet in lab) |   |  | 
-| 04/18 |W |  Team Research (meet in lab) |   |  | 
-| 04/20 |F |  Team Research (meet in lab) |   |  | 
-| 04/23 |M |  8 minute PowerPoint research proposal/preliminary data presentation |   |  | 
-| 04/25 |W |  Team Research (meet in lab) |   |  | 
-| 04/27 |F |  Team Research (meet in lab) |   |  | 
-| 04/30 |M |  Team Research (meet in lab) |   |  | 
-| 05/02 |W |  Team Research (meet in lab) |   |  | 
-| 05/04 |F |  Team Research (meet in lab) |   |  | 
-| 05/07 |M |  Team Research (meet in lab) |   |  | 
-| 05/09 |W |  Final presentations |   |  | 
+| Date |Day | Topic | Assignments | 
+|---|---|---|---|
+| 01/23 |W |  [Laboratory Safety](https://monroews.github.io/EnvEngLabTextbook//Laboratory_Safety/Laboratory_Safety.html] |  | 
+| 01/25 |F |  Course_Overview | [Team formation](https://goo.gl/forms/DK74EEAJFkQBToCY2) | 
+| 01/28 |M |  Laboratory_Measurements |  | 
+| 01/30 |W |  [Laboratory Measurements](https://monroews.github.io/EnvEngLabTextbook//Laboratory_Measurements/Laboratory_Measurements.html] | [Lab Data Sheet|http://courses.cit.cornell.edu/cee4530/data/Datasheet.xlsx] | 
+| 02/01 |F |  Acid_Rain | [Python Tutorial|https://github.com/monroews/CEE4530/blob/master/PythonTutorial.md] | 
+| 02/04 |M |  Acid_Rain |  | 
+| 02/06 |W |  [3 Acid Rain](https://monroews.github.io/EnvEngLabTextbook//3_Acid_Rain/3_Acid_Rain.html] | Laboratory Measurements (done individually in data spreadsheet and atom) | 
+| 02/08 |F |  Acid_Rain_in_review |  | 
+| 02/11 |M |  Acid_Rain |  | 
+| 02/13 |W |  [4 Acid Neutralizing Capacity](https://monroews.github.io/EnvEngLabTextbook//4_Acid_Neutralizing_Capacity/4_Acid_Neutralizing_Capacity.html] | Acid Rain- | 
+| 02/15 |F |  work_on_Acid_Rain_and_ANC_lab |  | 
+| 02/18 |M |  Break |  | 
+| 02/20 |W |  [5 Reactor Characteristics](https://monroews.github.io/EnvEngLabTextbook//5_Reactor_Characteristics/5_Reactor_Characteristics.html] | no prelab | 
+| 02/22 |F |  Reactors |  | 
+| 02/25 |M |  Reactors |  | 
+| 02/27 |W |  [5 Reactor Characteristics](https://monroews.github.io/EnvEngLabTextbook//5_Reactor_Characteristics/5_Reactor_Characteristics.html] | prelab for Reactor Characteristics | 
+| 03/01 |F |  Reactors_Reflections | Acid Rain and ANC+ | 
+| 03/04 |M |  Reactors |  | 
+| 03/06 |W |  [5 Reactor Characteristics](https://monroews.github.io/EnvEngLabTextbook//5_Reactor_Characteristics/5_Reactor_Characteristics.html] |  | 
+| 03/08 |F |  Reactors_Reflections |  | 
+| 03/11 |M |  Gas_Transfer | [Team evaluation|https://goo.gl/forms/yqJnbvx4l2HRaWD93] | 
+| 03/13 |W |  [6 Gas Transfer](https://monroews.github.io/EnvEngLabTextbook//6_Gas_Transfer/6_Gas_Transfer.html] | prelab for Gas Transfer | 
+| 03/15 |F |  Gas_Transfer |  | 
+| 03/18 |M |  Gas_Transfer | Reactors+ | 
+| 03/20 |W |  [6 Gas Transfer](https://monroews.github.io/EnvEngLabTextbook//6_Gas_Transfer/6_Gas_Transfer.html] |  | 
+| 03/22 |F |  Gas_Transfer |  | 
+| 03/25 |M |  Team_Project_Ideas |  | 
+| 03/27 |W |  [Team project brainstorming](https://monroews.github.io/EnvEngLabTextbook//Team_project_brainstorming/Team_project_brainstorming.html] | Gas Transfer+ | 
+| 03/29 |F |  Teams_submit_proposal | [Research Proposal] | 
+| 04/01 |M |  Spring_break |  | 
+| 04/03 |W |  [Spring break](https://monroews.github.io/EnvEngLabTextbook//Spring_break/Spring_break.html] |  | 
+| 04/05 |F |  Spring_break |  | 
+| 04/08 |M |  Scientific_Method |  | 
+| 04/10 |W |  [Team Research (meet in lab)](https://monroews.github.io/EnvEngLabTextbook//Team_Research_(meet_in_lab)/Team_Research_(meet_in_lab).html] |  | 
+| 04/12 |F |  Team_Research_(meet_in_lab) |  | 
+| 04/15 |M |  Team_Research_(meet_in_lab) |  | 
+| 04/16 |T |  Team_Research_(meet_in_lab) |  | 
+| 04/17 |W |  [Team Research (meet in lab)](https://monroews.github.io/EnvEngLabTextbook//Team_Research_(meet_in_lab)/Team_Research_(meet_in_lab).html] |  | 
+| 04/19 |F |  Team_Research_(meet_in_lab) |  | 
+| 04/22 |M |  8_minute_PowerPoint_research_proposal/preliminary_data_presentation |  | 
+| 04/24 |W |  [Team Research (meet in lab)](https://monroews.github.io/EnvEngLabTextbook//Team_Research_(meet_in_lab)/Team_Research_(meet_in_lab).html] |  | 
+| 04/26 |F |  Team_Research_(meet_in_lab) |  | 
+| 04/29 |M |  Team_Research_(meet_in_lab) |  | 
+| 05/01 |W |  [Team Research (meet in lab)](https://monroews.github.io/EnvEngLabTextbook//Team_Research_(meet_in_lab)/Team_Research_(meet_in_lab).html] |  | 
+| 05/03 |F |  Team_Research_(meet_in_lab) |  | 
+| 05/06 |M |  Team_Research_(meet_in_lab) |  | 
+| 05/08 |W |  [Final presentations](https://monroews.github.io/EnvEngLabTextbook//Final_presentations/Final_presentations.html] |  | 
