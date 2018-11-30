@@ -1,10 +1,6 @@
-
-[1 Laboratory Safety](https://github.com/monroews/CEE4530/raw/master/website/docx/1_Laboratory_Safety.docx)
-
 | Date |Day | Topic | Files|[Lab reports] | 
 |---|---|---|---|---|
-| 01/24 |W |  [1 Laboratory Safety](../CEE4530/website/docx/1 Laboratory Safety.docx) |  
-[!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/1 Laboratory Safety.pdf] | [Atom and Python Tutorial|https://github.com/AguaClara/aguaclara_tutorial/wiki] (start now) | 
+| 01/24 |W |  [1 Laboratory Safety](https://github.com/monroews/CEE4530/raw/master/website/docx/1 Laboratory Safety.docx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/1 Laboratory Safety.pdf] | [Atom and Python Tutorial|https://github.com/AguaClara/aguaclara_tutorial/wiki] (start now) | 
 | 01/26 |F |  [Course Overview|http://courses.cit.cornell.edu/cee4530/pptx/Course Overview.pptx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/Course Overview.pdf] |  | 
 | 01/29 |M |  [Laboratory Measurements|http://courses.cit.cornell.edu/cee4530/pptx/Laboratory Measurements.pptx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/Laboratory Measurements.pdf] | [Team formation|https://goo.gl/forms/DK74EEAJFkQBToCY2] | 
 | 01/31 |W |  [2 Laboratory Measurements|http://courses.cit.cornell.edu/cee4530/docx/2 Laboratory Measurements.docx] |  [!pdficon.png!|http://courses.cit.cornell.edu/cee4530/pdf/2 Laboratory Measurements.pdf] | [Lab Data Sheet|http://courses.cit.cornell.edu/cee4530/data/Datasheet.xlsx] | 
