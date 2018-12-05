@@ -38,7 +38,7 @@
 | 04/15 |M | Team Research (meet in lab) | |
 | 04/17 |W | Team Research (meet in lab) | |
 | 04/19 |F | Team Research (meet in lab) | |
-| 04/22 |M | Team Research (meet in lab) |[Prelim] |
+| 04/22 |M | Team Research (meet in lab) |[Prelim](Prelim) |
 | 04/24 |W | Team Research (meet in lab) | |
 | 04/26 |F | Team Research (meet in lab) | |
 | 04/29 |M | Team Research (meet in lab) | |
