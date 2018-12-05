@@ -4,85 +4,82 @@ All Lab reports must be submitted by email. The file name should be teamname_lab
 
 The Atom text editor will be used to analyze and document all experiment except the fundmentals lab.
 
-Laboratory reports come in 3 flavors:
+# Laboratory reports come in 3 flavors:
 
-Full lab reports (+)
+# Full lab reports (+)
 Write the laboratory report as if the experiment were your idea. Imagine that you are working for a consulting firm or in a research laboratory and that you needed to do laboratory research to investigate options for areal world project. You can use the Lab Manual as an example of a well formatted WORD document. The Atom reports should have similar formatting with the required python code. Full laboratory reports should include the following sections:
 
-Introduction and Objectives
+## Introduction and Objectives
 Write a paragraph on the goals of the experiment. Why did you decide to do this experiment? Introduce your approach by explaining what needs to be done to meet your goal for your real world project. Explain what you hoped to learn through this research. How did you expect this experiment to guide your decisions about the real world project that you are working on?
 
 This is the section where you can present the equations that you will be using. Format the equations using Latex to create a beautiful report.
 
-Procedures
+## Procedures
 Provide an overview of the methods that you used in your investigation. The best procedures give an overview of the method with an explanation of why you used those methods. There is no need to restate the step-by-step procedures as outlined in the lab manual: it is sufficient to cite the lab manual and include information on any deviations from the manual procedures. When method development is part of the laboratory exercise, a detailed description of the methods should be included. Methods and procedures need to be detailed enough so that one of your classmates could duplicate your work.
 
-Results and Discussion
+## Results and Discussion
 Present results in a clearly labeled format. Data analysis methods, equations, graphs, and tables should be presented in this section. The report text should refer to each equation, figure, and table. Include a table of relevant experimental parameters (e.g., measured flow rates, sample sizes, concentrations of reagents, etc.).
 
 Compare theoretical expectations with your results and discuss reasons for any observed deviations. If the results weren't as expected, suggest reasons why the laboratory results may have differed from theory and suggest improved techniques to obtain more accurate results or modifications to the theory to better describe the experimental conditions.
 
 Make sure that responses to specific questions and data analysis requested in the lab manual are included in this section. But don't answer the questions in a list format. Instead, include your answers as part of the narrative that is designed to meet your objectives.
 
-See below for conclusions and suggestions
-Atom Data analysis only (-)
+## See below for conclusions and suggestions
+# Atom Data analysis only (-)
 Data analysis laboratory reports must include answers to all of the questions from the lab manual as well as the mandatory elements of conclusions, suggestions/comments, and good graphs. The report and graphs should be in a well formatted Atom document where you also use python for all required data analysis. For this report a "storyline" is not necessary. The answers to the questions can be in a list format.
 
-You can use the Lab Manual as an example of a well formatted WORD document. The Atom reports should have similar formatting with the required python code .
+You can use the Lab Manual as an example of a well formatted document. The Atom reports should have similar formatting with the required python code.
 
-Spreadsheet and Atom Data analysis
-Used for the Fundamentals lab. 
-Submit both the data sheet and the atom analysis file
-
-Use units on all numbers to help improve self documentation.
-
-Do all calculations with units in Atom.
-Designate an area in the atom markdown sheet where all the constants are entered. Name the constants.
-
-Use equations to logically show dependency. Don't type in numbers that should be calculated values..
+# Spreadsheet and Atom Data analysis
+* Used for the Fundamentals lab. 
+* Submit both the data sheet and the atom analysis file
+* Use units on all numbers to help improve self documentation.
+* Do all calculations with units in Atom.
+* Designate an area in the atom markdown sheet where all the constants are entered. Name the constants.
+* Use equations to logically show dependency. Don't type in numbers that should be calculated values..
 
 All laboratory reports (all 3 flavors!) must include conclusions, suggestions/comments and well done graphs!
 
-Conclusions
+## Conclusions
 
 The conclusions section should not include any new observation. It is the place to summarize the results in a few sentences. Make sure you connect your conclusions to your objectives for doing the research.
 
-Suggestions/comments
+## Suggestions/comments
 I value your thoughts on where changes are needed as well as what is working well. Include ideas for:
 
-improving the data acquisition software
-modifying the experimental apparatus
-making the experiment easier to understand
-modifying the experiment to include some new experimental aspect related to the main topic
-alternate ways to analyze the data
-Editing checklist
+* improving the data acquisition software
+* modifying the experimental apparatus
+* making the experiment easier to understand
+* modifying the experiment to include some new experimental aspect related to the main topic
+* alternate ways to analyze the data
+# Editing checklist
 
-wrong	right
-Use symbol font for symbols	ug	mg
-One space between numbers and units	5mg	5 mg
-No leading decimals	.3 g	0.3 g
-Graph captions	Graph 1. blah blah blah	Figure 1. blah blah blah
-Figure captions	above table	below table
-Table captions	below table	above table
+                                    wrong    right
+Use symbol font for symbols	      ug      mg
+One space between numbers and units   5mg     5 mg
+No leading decimals                   .3 g     0.3 g
+Graph captions	                    Graph 1. 	Figure 1. 
+Figure captions	                 above figure  below figure
+Table captions	                  below table  above table
 
 
-A common mistake of technical writers is to not include enough graphs, pictures, and drawings in their documents. These figures are each worth many words. Use figures that are well labeled to provide information that would be hard to understand if only presented as text.
-Learn to use Markdown to create simple formatting. Minimize special formatting of text. 
-Make sure every sentence contributes to your report. Watch out for meaningless fluff! Practice the skill of making each sentence as conscise as possible.
-Enter equations using Latex. Online equation editors can help create the Latex code. 
-Make sure the figures have captions and that you refer to each figure in the text. Don't refer to them as graphs! Refer to them as Figures!
-Place table captions above the table.
-Make sure your graphs meet the guidelines (see below)!
-Don't forget conclusions and suggestions!
-Graphs
+* A common mistake of technical writers is to not include enough graphs, pictures, and drawings in their documents. These images are each worth many words. Use figures that are well labeled to provide information that would be hard to understand if only presented as text.
+* Learn to use Markdown to create simple formatting. Minimize special formatting of text. 
+* Make sure every sentence contributes to your report. Watch out for meaningless fluff! Practice the skill of making each sentence as conscise as possible.
+* Enter equations using Latex. Online equation editors can help create the Latex code. 
+* Make sure the figures have captions and that you refer to each figure in the text. Don't refer to them as graphs! Refer to them as Figures!
+* Place table captions above the table.
+* Make sure your graphs meet the guidelines (see below)!
+* Don't forget conclusions and suggestions!
+# Graphs
 Presenting data in an understandable format requires thought and attention to detail. Follow these guidelines when preparing lab reports and oral reports.
 
-Label all axes and include units where appropriate.
-Eliminate parts of the range in both x and y axis that aren't used or that aren't meaningful. For example, the pH range 0-3 isn't used in the acid lake experiment.
-Place a caption with a brief description below the graph.
-Use data symbols to show data points unless there is so much data that the symbols overlap. If the data symbols overlap it is better to connect the data points with a line and not show the data symbols.
-When presenting multiple plots on a single graph make sure that it is easy to distinguish the plots using the legend.
-If curve fitting is used explain why and include the equation (either on the graph or elsewhere in the report).
-If a model or theoretical curve is presented it should be a smooth curve without data points.
-Insert the graph in your report after the first reference to it in the text.
-Scale the size of the graph so it is large enough to see the data and read the text.
+* Label all axes and include units where appropriate.
+* Eliminate parts of the range in both x and y axis that aren't used or that aren't meaningful. For example, the pH range 0-3 isn't used in the acid lake experiment.
+* Place a caption with a brief description below the graph.
+* Use data symbols to show data points unless there is so much data that the symbols overlap. If the data symbols overlap it is better to connect the data points with a line and not show the data symbols.
+* When presenting multiple plots on a single graph make sure that it is easy to distinguish the plots using the legend.
+* If curve fitting is used explain why and include the equation (either on the graph or elsewhere in the report).
+* If a model or theoretical curve is presented it should be a smooth curve without data points.
+* Insert the graph in your report after the first reference to it in the text.
+* Scale the size of the graph so it is large enough to see the data and read the text.
