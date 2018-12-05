@@ -1,1 +1,1 @@
-The prelim will be a take home, open book, and open internet
+The prelim will be a take home, open book, and open internet. You are only allowed to ask TAs or Monroe for assistance. You are not allowed to communicate with any of your classmates about the exam. 
