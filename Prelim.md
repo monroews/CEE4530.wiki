@@ -1,0 +1,1 @@
+The prelim will be a take home, open book, and open internet
