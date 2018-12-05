@@ -20,7 +20,7 @@
 | 03/04 |M |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) |  |
 | 03/06 |W |  [Adsorption](https://monroews.github.io/EnvEngLabTextbook/Adsorption/Adsorption.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Adsorption/Adsorption.html#prelab-questions) | 
 | 03/08 |F |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) | Reactors+ |
-| 03/11 |M |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) | [Team evaluation|https://goo.gl/forms/yqJnbvx4l2HRaWD93] |
+| 03/11 |M |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) | [Team evaluation](https://goo.gl/forms/yqJnbvx4l2HRaWD93) |
 | 03/13 |W |  [Adsorption](https://monroews.github.io/EnvEngLabTextbook/Adsorption/Adsorption.html) |  |
 | 03/15 |F |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) |  |
 | 03/18 |M |  [Gas Transfer](https://github.com/monroews/CEE4530/blob/master/website/pptx/Gas_Transfer.pptx?raw=true) |  |
@@ -34,11 +34,11 @@
 | 04/05 |F | Spring break | |
 | 04/08 |M |  [Scientific Method](https://github.com/monroews/CEE4530/blob/master/website/pptx/Scientific_Method.pptx?raw=true) |  |
 | 04/10 |W | Team Research (meet in lab) | |
-| 04/12 |F | Team Research (meet in lab) |[Research Proposal] |
+| 04/12 |F | Team Research (meet in lab) |[Research Proposal](Research-Proposal) |
 | 04/15 |M | Team Research (meet in lab) | |
 | 04/17 |W | Team Research (meet in lab) | |
 | 04/19 |F | Team Research (meet in lab) | |
-| 04/22 |M | Team Research (meet in lab) |Prelim |
+| 04/22 |M | Team Research (meet in lab) |[Prelim] |
 | 04/24 |W | Team Research (meet in lab) | |
 | 04/26 |F | Team Research (meet in lab) | |
 | 04/29 |M | Team Research (meet in lab) | |
