@@ -1,14 +1,15 @@
 ## [[Home]]
+* [Lab Manual](https://monroews.github.io/EnvEngLabTextbook/)
 * [[Instructor]]
-* [[TAs]]
+* [[TAs and OH]]
 * [[Grading]]
 
 ## [[Syllabus]]
-* [[Design Challenges|Design-Challenges]]
-* [[Design Project]]
-
-
-* [[Prelims]]
+* [[Lab Reports]]
+* [[Project ideas]]
+* [[Research Proposal]]
+* [[Final Presentations]]
+* [[Prelim]]
 
 ## [[Resources]]
 * [Atom Tutorials](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation)
