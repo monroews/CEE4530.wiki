@@ -1,0 +1,18 @@
+## [[Home]]
+* [[Instructor]]
+* [[TAs]]
+* [[Grading]]
+
+## [[Syllabus]]
+* [[Design Challenges|Design-Challenges]]
+* [[Design Project]]
+
+
+* [[Prelims]]
+
+## [[Resources]]
+* [Atom Tutorials](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation)
+* [[Fluids Review Guide|Fluids-Review-Guide]]
+* [[Bad Bugs|Bad-Bugs]]
+* [[Organizations]]
+* [FAQ Sedimentation](FAQ-Sedimentation)
