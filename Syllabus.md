@@ -1,6 +1,6 @@
 | Date |Day | Topic | Assignments | 
 |---|---|---|---|
-| 01/23 |W |  [Laboratory Safety](https://monroews.github.io/EnvEngLabTextbook/Laboratory_Safety/Laboratory_Safety.html) |  |
+| 01/23 |W |  [Laboratory Safety](https://monroews.github.io/EnvEngLabTextbook/Laboratory_Safety/Laboratory_Safety.html) | [Atom installation](https://github.com/AguaClara/aguaclara_tutorial/wiki) |
 | 01/25 |F |  [Course Overview](https://github.com/monroews/CEE4530/blob/master/website/pptx/Course_Overview.pptx?raw=true) | [Team formation](https://goo.gl/forms/DK74EEAJFkQBToCY2) |
 | 01/28 |M |  [Laboratory Measurements](https://github.com/monroews/CEE4530/blob/master/website/pptx/Laboratory_Measurements.pptx?raw=true) |  |
 | 01/30 |W |  [Laboratory Measurements](https://monroews.github.io/EnvEngLabTextbook/Laboratory_Measurements/Laboratory_Measurements.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Laboratory_Measurements/Laboratory_Measurements.html#prelab-questions) | 
