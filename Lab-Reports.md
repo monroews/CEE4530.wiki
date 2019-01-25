@@ -1,8 +1,8 @@
-Laboratory reports and assignments are due by 12 noon on Wednesday the week after the laboratory exercise. Late laboratory reports will be accepted but will be docked 10%/day. Check your report before handing it in.
+Laboratory reports and assignments are due by 12 noon on Friday the week after the laboratory exercise. Late laboratory reports will be accepted but will be docked 10%/day. Check your report before handing it in.
 
 All Lab reports must be submitted by [email](mailto:cee_4530@cornell.edu). The file name should be teamname_labtitle. 
 
-The Atom text editor will be used to analyze and document all experiment except the fundmentals lab.
+The Atom text editor will be used to analyze and document all experiment except the fundamentals lab.
 
 # Laboratory reports come in 3 flavors:
 
