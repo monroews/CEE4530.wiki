@@ -3,6 +3,7 @@
 * [[Instructor]]
 * [[TAs and OH]]
 * [[Grading]]
+* [[Lab Access]]
 
 ## [[Syllabus]]
 * [[Lab Reports]]
