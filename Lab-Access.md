@@ -11,13 +11,9 @@ All users of the Engineering laboratories and shops must receive the Chemical Sa
 * Click on the [Enroll] to launch the training activity
 * Make sure your choose the web-based training module, not classroom.
 * Complete Laboratory Safety and ChemWaste trainings.
-* Proof on training procedure and gaining card access:*
-* Login to CU Learn
-* Select Self Service > Learning > All Learning
-* Highlight table containing completed training information and Copy (Ctrl+C)
-* Open new Word document and paste (Ctrl+V)
-* Save as "your NetID proof of training" (e.g. “sgl38proof of training”) and send [cee_4530@cornell.edu](mailto:cee_4530@cornell.edu)
-*** New training will take up to ten days to appear in the CU Learn training history table above.
+
+## Proof on training procedure and gaining card access:*
+* send the two certificates from the completed courses to [cee_4530@cornell.edu](mailto:cee_4530@cornell.edu)
 
 ## Check List
 * First and Last name with Cornell Net ID
