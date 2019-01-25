@@ -18,8 +18,9 @@ All users of the Engineering laboratories and shops must receive the Chemical Sa
 * Open new Word document and paste (Ctrl+V)
 * Save as "your NetID proof of training" (e.g. “sgl38proof of training”) and send [cee_4530@cornell.edu](mailto:cee_4530@cornell.edu)
 *** New training will take up to ten days to appear in the CU Learn training history table above.
+
 ## Check List
-*First and Last name with Cornell Net ID
-*Number that appears on your Cornell ID card
-*Proof of training 
-*Email all the above info to [cee_4530@cornell.edu](mailto:cee_4530@cornell.edu)
+* First and Last name with Cornell Net ID
+* Number that appears on your Cornell ID card
+* Proof of training 
+* Email all the above info to [cee_4530@cornell.edu](mailto:cee_4530@cornell.edu)
