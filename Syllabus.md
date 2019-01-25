@@ -2,7 +2,7 @@
 |---|---|---|---|
 | 01/23 |W |  [Laboratory Safety](https://monroews.github.io/EnvEngLabTextbook/Laboratory_Safety/Laboratory_Safety.html) | [Atom installation](https://github.com/AguaClara/aguaclara_tutorial/wiki) |
 | 01/25 |F |  [Course Overview](https://github.com/monroews/CEE4530/blob/master/website/pptx/Course_Overview.pptx?raw=true) | [Team formation](https://goo.gl/forms/DK74EEAJFkQBToCY2) |
-| 01/28 |M |  [Laboratory Measurements](https://github.com/monroews/CEE4530/blob/master/website/pptx/Laboratory_Measurements.pptx?raw=true) | [Safety Training](Lab Access) |
+| 01/28 |M |  [Laboratory Measurements](https://github.com/monroews/CEE4530/blob/master/website/pptx/Laboratory_Measurements.pptx?raw=true) | [[Lab Access]] |
 | 01/30 |W |  [Laboratory Measurements](https://monroews.github.io/EnvEngLabTextbook/Laboratory_Measurements/Laboratory_Measurements.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Laboratory_Measurements/Laboratory_Measurements.html#prelab-questions) | 
 | 02/01 |F |  [Acid Rain](https://github.com/monroews/CEE4530/blob/master/website/pptx/Acid_Rain.pptx?raw=true) | [Python Tutorial](https://github.com/monroews/CEE4530/blob/master/PythonTutorial.md) |
 | 02/04 |M |  [Acid Rain](https://github.com/monroews/CEE4530/blob/master/website/pptx/Acid_Rain.pptx?raw=true) |  |
