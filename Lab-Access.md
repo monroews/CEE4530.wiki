@@ -12,7 +12,11 @@ All users of the Engineering laboratories and shops must receive the Chemical Sa
 * Make sure your choose the web-based training module, not classroom.
 * Complete Laboratory Safety and ChemWaste trainings.
 
-## Proof on training procedure and gaining card access:*
+## Proof on training procedure and gaining card access:
+* Complete the courses 
+* Go to the plan home page
+* Under learning and certifications and the green circle, click completed
+* Click print certificate for EHS 2555 and EHS 2716 (perhaps print as pdf)
 * send the two certificates from the completed courses to [cee_4530@cornell.edu](mailto:cee_4530@cornell.edu)
 
 ## Check List
