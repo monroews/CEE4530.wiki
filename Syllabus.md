@@ -11,7 +11,7 @@
 | 02/11 |M |  [Acid Rain](https://github.com/monroews/CEE4530/blob/master/website/pptx/Acid_Rain.pptx?raw=true) |  |
 | 02/13 |W |  [Acid Neutralizing Capacity](https://monroews.github.io/EnvEngLabTextbook/Acid_Neutralizing_Capacity/Acid_Neutralizing_Capacity.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Acid_Neutralizing_Capacity/Acid_Neutralizing_Capacity.html#prelab-questions) | 
 | 02/15 |F | work on Acid Rain and ANC lab |Acid Rain- |
-| 02/18 |M | Break | |
+| 02/18 |M | Reactors | [Prelab](https://monroews.github.io/EnvEngLabTextbook/Reactors/Reactors.html#prelab-questions) | 
 | 02/20 |W |  [Reactor Characteristics](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html) |  |
 | 02/22 |F |  [Reactors](https://github.com/monroews/CEE4530/blob/master/website/pptx/Reactors.pptx?raw=true) |  |
 | 02/25 |M | Break | |
