@@ -14,7 +14,7 @@
 | 02/18 |M | Break | |
 | 02/20 |W |  [Reactor Characteristics](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html) |  |
 | 02/22 |F |  [Reactors](https://github.com/monroews/CEE4530/blob/master/website/pptx/Reactors.pptx?raw=true) |  |
-| 02/25 |M |  [Reactors](https://github.com/monroews/CEE4530/blob/master/website/pptx/Reactors.pptx?raw=true) |  |
+| 02/25 |M | Break | |
 | 02/27 |W |  [Reactor Characteristics](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html#prelab-questions) | 
 | 03/01 |F |  [Reactors Reflections](https://github.com/monroews/CEE4530/blob/master/website/pptx/Reactors_Reflections.pptx?raw=true) | Acid Rain and ANC+ |
 | 03/04 |M |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) |  |
