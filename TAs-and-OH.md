@@ -10,4 +10,3 @@ For python assistance, you can also contact
 
 * Tuesday: 5:30-6:30, 150 Hollister
 * Thursday: 5:00-6:00, 150 Hollister
-* Thursday: 7:00-8:00, 150 Hollister
