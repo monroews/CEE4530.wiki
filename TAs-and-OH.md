@@ -6,7 +6,7 @@
 For python assistance, you can also contact
 * [Hannah Si](mailto:hs649@cornell.edu)
 
-# Office Hours - TBD - this is draft
+# Office Hours
 
 * Tuesday: 5:30-6:30, 150 Hollister
 * Thursday: 5:00-6:00, 150 Hollister
