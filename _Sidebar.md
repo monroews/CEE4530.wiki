@@ -15,3 +15,4 @@
 ## Resources
 * [Atom, Python, Github Tutorials](https://github.com/AguaClara/aguaclara_tutorial/wiki)
 * [AguaClara code base](https://github.com/AguaClara/aguaclara/blob/master/aguaclara/research/environmental_processes_analysis.py)
+* [[TA Manual]]
