@@ -9,4 +9,4 @@ For python assistance, you can also contact
 # Office Hours
 
 * Tuesday: 5:30-6:30, 150 Hollister
-* Thursday: 5:00-6:00, 150 Hollister
+* Thursday: 6:00-7:15, 150 Hollister
