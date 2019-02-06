@@ -7,7 +7,7 @@
 | 02/01 |F |  [Acid Rain](https://github.com/monroews/CEE4530/blob/master/website/pptx/Acid_Rain.pptx?raw=true) | [Python Tutorial](https://github.com/monroews/CEE4530/blob/master/PythonTutorial.md) |
 | 02/04 |M |  [Acid Rain](https://github.com/monroews/CEE4530/blob/master/website/pptx/Acid_Rain.pptx?raw=true) |  |
 | 02/06 |W |  [Acid Rain](https://monroews.github.io/EnvEngLabTextbook/Acid_Rain/Acid_Rain.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Acid_Rain/Acid_Rain.html#prelab-questions) | 
-| 02/08 |F |  [Acid Rain in Review](https://github.com/monroews/CEE4530/blob/master/website/pptx/Acid_Rain_in_Review.pptx?raw=true) | Fundamentals Lab Data Sheet and markdown analysis/report |
+| 02/08 |F |  [Acid Rain in Review](https://github.com/monroews/CEE4530/blob/master/website/pptx/Acid_Rain_in_Review.pptx?raw=true) | Fundamentals Lab Data Sheet and markdown analysis- |
 | 02/11 |M |  [Acid Rain](https://github.com/monroews/CEE4530/blob/master/website/pptx/Acid_Rain.pptx?raw=true) |  |
 | 02/13 |W |  [Acid Neutralizing Capacity](https://monroews.github.io/EnvEngLabTextbook/Acid_Neutralizing_Capacity/Acid_Neutralizing_Capacity.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Acid_Neutralizing_Capacity/Acid_Neutralizing_Capacity.html#prelab-questions) | 
 | 02/15 |F | work on Acid Rain and ANC lab |Acid Rain- |
