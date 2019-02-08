@@ -10,7 +10,7 @@
 | 02/08 |F |  [Acid Rain in Review](https://github.com/monroews/CEE4530/blob/master/website/pptx/Acid_Rain_in_Review.pptx?raw=true) | Fundamentals Lab Data Sheet and markdown analysis- |
 | 02/11 |M |  [Acid Rain](https://github.com/monroews/CEE4530/blob/master/website/pptx/Acid_Rain.pptx?raw=true) |  |
 | 02/13 |W |  [Acid Neutralizing Capacity](https://monroews.github.io/EnvEngLabTextbook/Acid_Neutralizing_Capacity/Acid_Neutralizing_Capacity.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Acid_Neutralizing_Capacity/Acid_Neutralizing_Capacity.html#prelab-questions) | 
-| 02/15 |F | work on Acid Rain and ANC lab |Acid Rain- |
+| 02/15 |F | work on Acid Rain and ANC lab |Acid Rain-  [example](https://github.com/monroews/CEE4530/blob/master/Examples/Acid_rain.md) |
 | 02/18 |M | Reactors | |
 | 02/20 |W |  [Reactor Characteristics](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html#prelab-questions) | 
 | 02/22 |F |  [Reactors](https://github.com/monroews/CEE4530/blob/master/website/pptx/Reactors.pptx?raw=true) |  |
