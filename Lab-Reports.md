@@ -1,10 +1,12 @@
 Laboratory reports and assignments are due by 12 noon on Friday the week after the laboratory exercise. Late laboratory reports will be accepted but will be docked 10%/day. Check your report before handing it in.
 
 All Lab reports must be submitted by [email](mailto:cee_4530@cornell.edu). 
-* The markdown file name should be teamnumber_labtitle.
+* The markdown file name should be teamnumber_labtitle (Example 4_acidrain.md)
 * Only submit ONE file. That file must contain url links to images and data that are available online.
 * Use markdown formatting for everything except equations.
 * Do not use html formatting.
+* start with a title! `# my awesome title for this report`
+* List the authors of the report
 
 The Atom text editor will be used to analyze and document all experiment except the fundamentals lab.
 
@@ -30,13 +32,13 @@ Make sure that responses to specific questions and data analysis requested in th
 
 ## See below for conclusions and suggestions
 # Atom Data analysis only (-)
-Data analysis laboratory reports must include answers to all of the questions from the lab manual as well as the mandatory elements of conclusions, suggestions/comments, and good graphs. The report and graphs should be in a well formatted Atom document where you also use python for all required data analysis. For this report a "storyline" is not necessary. The answers to the questions can be in a list format.
+Data analysis laboratory reports must include answers to all of the questions from the lab manual as well as the mandatory elements of conclusions, suggestions/comments, and good graphs. The report and graphs should be in a single well formatted Atom markdown document where you also use python for all required data analysis. For this report a "storyline" is not necessary. The answers to the questions can be in a list format.
 
 You can use the Lab Manual as an example of a well formatted document. The Atom reports should have similar formatting with the required python code.
 
 # Spreadsheet and Atom Data analysis
 * Used for the Fundamentals lab. 
-* Submit both the data sheet and the atom analysis file
+* Submit both the data sheet and the atom markdown analysis file
 * Use units on all numbers to help improve self documentation.
 * Do all calculations with units in Atom.
 * Designate an area in the atom markdown sheet where all the constants are entered. Name the constants.
@@ -69,7 +71,7 @@ Table captions	                  below table  above table
 
 * A common mistake of technical writers is to not include enough graphs, pictures, and drawings in their documents. These images are each worth many words. Use figures that are well labeled to provide information that would be hard to understand if only presented as text.
 * Learn to use Markdown to create simple formatting. Minimize special formatting of text. 
-* Make sure every sentence contributes to your report. Watch out for meaningless fluff! Practice the skill of making each sentence as conscise as possible.
+* Make sure every sentence contributes to your report. Watch out for meaningless fluff! Practice the skill of making each sentence as concise as possible.
 * Enter equations using Latex. Online equation editors can help create the Latex code. 
 * Make sure the figures have captions and that you refer to each figure in the text. Don't refer to them as graphs! Refer to them as Figures!
 * Place table captions above the table.
