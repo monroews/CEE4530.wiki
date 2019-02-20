@@ -4,6 +4,7 @@ All Lab reports must be submitted by [email](mailto:cee_4530@cornell.edu).
 * The markdown file name should be teamnumber_labtitle (Example 4_acidrain.md)
 * Only submit ONE file. That file must contain url links to images and data that are available online.
 * Use markdown formatting for everything except equations.
+* Include all data analysis in an Appendix at the bottom of the report.
 * Do not use html formatting.
 * start with a title! `# my awesome title for this report`
 * List the authors of the report
@@ -30,21 +31,26 @@ Compare theoretical expectations with your results and discuss reasons for any o
 
 Make sure that responses to specific questions and data analysis requested in the lab manual are included in this section. But don't answer the questions in a list format. Instead, include your answers as part of the narrative that is designed to meet your objectives.
 
-## See below for conclusions and suggestions
+## See below for conclusions, suggestions, and appendix
+
 # Atom Data analysis only (-)
 Data analysis laboratory reports must include answers to all of the questions from the lab manual as well as the mandatory elements of conclusions, suggestions/comments, and good graphs. The report and graphs should be in a single well formatted Atom markdown document where you also use python for all required data analysis. For this report a "storyline" is not necessary. The answers to the questions can be in a list format.
+
+## Appendix
+Put all of the python code in the Appendix at the bottom of the report. Ideally make this one block of code with comments so that it can both be understood and be executed all at once.
 
 You can use the Lab Manual as an example of a well formatted document. The Atom reports should have similar formatting with the required python code.
 
 # Spreadsheet and Atom Data analysis
+
 * Used for the Fundamentals lab. 
 * Submit both the data sheet and the atom markdown analysis file
 * Use units on all numbers to help improve self documentation.
-* Do all calculations with units in Atom.
+* Do all calculations with units in Atom in an appendix at the bottom of the report..
 * Designate an area in the atom markdown sheet where all the constants are entered. Name the constants.
 * Use equations to logically show dependency. Don't type in numbers that should be calculated values..
 
-All laboratory reports (all 3 flavors!) must include conclusions, suggestions/comments and well done graphs!
+All laboratory reports (all 3 flavors!) must include conclusions, suggestions/comments, appendix, and well formatted graphs!
 
 ## Conclusions
 
@@ -77,12 +83,14 @@ Table captions	                  below table  above table
 * Place table captions above the table.
 * Make sure your graphs meet the guidelines (see below)!
 * Don't forget conclusions and suggestions!
+
 # Graphs
+
 Presenting data in an understandable format requires thought and attention to detail. Follow these guidelines when preparing lab reports and oral reports.
 
 * Label all axes and include units where appropriate.
 * Eliminate parts of the range in both x and y axis that aren't used or that aren't meaningful. For example, the pH range 0-3 isn't used in the acid lake experiment.
-* Place a caption with a brief description below the graph.
+* Place a caption with a brief description below the graph. (no title!)
 * Use data symbols to show data points unless there is so much data that the symbols overlap. If the data symbols overlap it is better to connect the data points with a line and not show the data symbols.
 * When presenting multiple plots on a single graph make sure that it is easy to distinguish the plots using the legend.
 * If curve fitting is used explain why and include the equation (either on the graph or elsewhere in the report).
