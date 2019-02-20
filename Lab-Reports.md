@@ -57,13 +57,14 @@ All laboratory reports (all 3 flavors!) must include conclusions, suggestions/co
 The conclusions section should not include any new observation. It is the place to summarize the results in a few sentences. Make sure you connect your conclusions to your objectives for doing the research.
 
 ## Suggestions/comments
-I value your thoughts on where changes are needed as well as what is working well. Include ideas for:
+I value your thoughts on where changes are needed as well as what is working well. Please provide very clear ideas that I can add to the lab manual or change in how we run the lab. Include ideas for:
 
 * improving the data acquisition software
-* modifying the experimental apparatus
-* making the experiment easier to understand
+* modifying the experimental apparatus (Explain what you would like to change and why)
+* making the experiment easier to understand (provide proposed change to the lab manual)
 * modifying the experiment to include some new experimental aspect related to the main topic
-* alternate ways to analyze the data
+* alternate ways to analyze the data (As we build better tools we can do cooler analysis!)
+
 # Editing checklist
 
                                     wrong    right
