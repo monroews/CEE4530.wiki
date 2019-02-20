@@ -13,7 +13,7 @@
 | 02/15 |F | work on Acid Rain and ANC lab |Acid Rain-  [example](https://github.com/monroews/CEE4530/blob/master/Examples/Acid_rain.md) |
 | 02/18 |M |  [Gas Transfer](https://github.com/monroews/CEE4530/blob/master/website/pptx/Gas_Transfer.pptx?raw=true) |  |
 | 02/20 |W |  [Gas Transfer](https://monroews.github.io/EnvEngLabTextbook/Gas_Transfer/Gas_Transfer.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Gas_Transfer/Gas_Transfer.html#prelab-questions) | 
-| 02/22 |F |  [Gas Transfer](https://github.com/monroews/CEE4530/blob/master/website/pptx/Gas_Transfer.pptx?raw=true) |  |
+| 02/22 |F | Work on Gas Transfer analysis | |
 | 02/25 |M | Break | |
 | 02/27 |W |  [Reactor Characteristics](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html#prelab-questions) | 
 | 03/01 |F |  [Reactors](https://github.com/monroews/CEE4530/blob/master/website/pptx/Reactors.pptx?raw=true) | Acid Rain and ANC+ [example](https://github.com/monroews/CEE4530/blob/master/Examples/ANC.md) |
