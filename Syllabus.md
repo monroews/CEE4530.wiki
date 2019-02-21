@@ -13,27 +13,27 @@
 | 02/15 |F | work on Acid Rain and ANC lab |Acid Rain-  [example](https://github.com/monroews/CEE4530/blob/master/Examples/Acid_rain.md) |
 | 02/18 |M |  [Gas Transfer](https://github.com/monroews/CEE4530/blob/master/website/pptx/Gas_Transfer.pptx?raw=true) |  |
 | 02/20 |W |  [Gas Transfer](https://monroews.github.io/EnvEngLabTextbook/Gas_Transfer/Gas_Transfer.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Gas_Transfer/Gas_Transfer.html#prelab-questions) | 
-| 02/22 |F | Work on Gas Transfer analysis | |
+| 02/22 |F | work on Acid Rain and ANC lab |[Team evaluation](https://goo.gl/forms/yqJnbvx4l2HRaWD93) |
 | 02/25 |M | Break | |
-| 02/27 |W |  [Reactor Characteristics](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html#prelab-questions) | 
-| 03/01 |F |  [Reactors](https://github.com/monroews/CEE4530/blob/master/website/pptx/Reactors.pptx?raw=true) | Acid Rain and ANC+ [example](https://github.com/monroews/CEE4530/blob/master/Examples/ANC.md) |
-| 03/04 |M | Reactors | |
+| 02/27 |W |  [Gas Transfer](https://monroews.github.io/EnvEngLabTextbook/Gas_Transfer/Gas_Transfer.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Gas_Transfer/Gas_Transfer.html#prelab-questions) | 
+| 03/01 |F |  [Gas Transfer](https://github.com/monroews/CEE4530/blob/master/website/pptx/Gas_Transfer.pptx?raw=true) | Acid Rain and ANC+ [example](https://github.com/monroews/CEE4530/blob/master/Examples/ANC.md) |
+| 03/04 |M | Work on Gas Transfer analysis | |
 | 03/06 |W |  [Reactor Characteristics](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html) |  |
 | 03/08 |F |  [Reactors Reflections](https://github.com/monroews/CEE4530/blob/master/website/pptx/Reactors_Reflections.pptx?raw=true) | Gas Transfer- |
-| 03/11 |M |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) |  |
-| 03/13 |W |  [Adsorption](https://monroews.github.io/EnvEngLabTextbook/Adsorption/Adsorption.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Adsorption/Adsorption.html#prelab-questions) | 
-| 03/15 |F |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) | Reactors+ |
-| 03/18 |M |  [Project Ideas](https://github.com/monroews/CEE4530/blob/master/website/pptx/Project_Ideas.pptx?raw=true) | [Team evaluation](https://goo.gl/forms/yqJnbvx4l2HRaWD93) |
-| 03/20 |W |  [Team project brainstorming](https://monroews.github.io/EnvEngLabTextbook/Team_project_brainstorming/Team_project_brainstorming.html) |  |
-| 03/22 |F |  [Teams submit proposal](https://github.com/monroews/CEE4530/blob/master/website/pptx/Teams_submit_proposal.pptx?raw=true) | Adsorption- |
-| 03/25 |M |  [Scientific Method](https://github.com/monroews/CEE4530/blob/master/website/pptx/Scientific_Method.pptx?raw=true) |  |
-| 03/27 |W | Team Research (meet in lab) | |
-| 03/29 |F | Team Research (meet in lab) | |
+| 03/11 |M |  [Reactors](https://github.com/monroews/CEE4530/blob/master/website/pptx/Reactors.pptx?raw=true) |  |
+| 03/13 |W |  [Reactor Characteristics](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html#prelab-questions) | 
+| 03/15 |F |  [Reactors Reflections](https://github.com/monroews/CEE4530/blob/master/website/pptx/Reactors_Reflections.pptx?raw=true) |  |
+| 03/18 |M |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) |  |
+| 03/20 |W |  [Adsorption](https://monroews.github.io/EnvEngLabTextbook/Adsorption/Adsorption.html) |  |
+| 03/22 |F |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) | Reactors+ |
+| 03/25 |M |  [Project Ideas](https://github.com/monroews/CEE4530/blob/master/website/pptx/Project_Ideas.pptx?raw=true) |  |
+| 03/27 |W | Team project brainstorming | |
+| 03/29 |F | Teams submit proposal |Adsorption- |
 | 04/01 |M | Spring break | |
 | 04/03 |W | Spring break | |
 | 04/05 |F | Spring break | |
-| 04/08 |M | Team Research (meet in lab) |[Research Proposal](Research-Proposal) |
-| 04/10 |W | Team Research (meet in lab) | |
+| 04/08 |M | Scientific Method | |
+| 04/10 |W | Team Research (meet in lab) |[Research Proposal](Research-Proposal) |
 | 04/12 |F | Team Research (meet in lab) | |
 | 04/15 |M | Team Research (meet in lab) |[Prelim](Prelim) |
 | 04/17 |W | Team Research (meet in lab) | |
