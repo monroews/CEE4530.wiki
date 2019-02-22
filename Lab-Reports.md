@@ -6,9 +6,11 @@ All Lab reports must be submitted by [email](mailto:cee_4530@cornell.edu).
 * Use markdown formatting for everything except equations.
 * Include all data analysis in an Appendix at the bottom of the report.
 * Do not use html formatting.
-* start with a title! `# my awesome title for this report`
+* Start with a title! `# my awesome title for this report`
 * List the authors of the report and the number of hours each author spent creating the report.
 * Use code provide in the aguaclara repository. Don't copy code! Instead use the code by using an import statement such as `import aguaclara.research.environmental_processes_analysis as epa`. Then you can use use code in epa by calling it `epa.ANC_open(3)`.
+* All calculations go in the report. The inputs for the report should be the measurements that you made in the lab. Thus measured flow rates and measured volumes are used to calculate the hydraulic residence time. Don't use a calculator to calculate values that you then enter into the python code!
+
 
 The Atom text editor will be used to analyze and document all experiment except the fundamentals lab.
 
