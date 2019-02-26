@@ -15,16 +15,16 @@
 | 02/20 |W |  [Gas Transfer](https://monroews.github.io/EnvEngLabTextbook/Gas_Transfer/Gas_Transfer.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Gas_Transfer/Gas_Transfer.html#prelab-questions) | 
 | 02/22 |F | work on Acid Rain and ANC lab |[Team evaluation](https://goo.gl/forms/yqJnbvx4l2HRaWD93) |
 | 02/25 |M | Break | |
-| 02/27 |W |  [Gas Transfer](https://monroews.github.io/EnvEngLabTextbook/Gas_Transfer/Gas_Transfer.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Gas_Transfer/Gas_Transfer.html#prelab-questions) | 
-| 03/01 |F |  [Gas Transfer](https://github.com/monroews/CEE4530/blob/master/website/pptx/Gas_Transfer.pptx?raw=true) | Acid Rain and ANC+ [example](https://github.com/monroews/CEE4530/blob/master/Examples/ANC.md) |
-| 03/04 |M | Work on Gas Transfer analysis | |
-| 03/06 |W |  [Reactor Characteristics](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html) |  |
+| 02/27 |W |  [Gas Transfer](https://monroews.github.io/EnvEngLabTextbook/Gas_Transfer/Gas_Transfer.html) |  |
+| 03/01 |F |  [Work on Gas Transfer analysis](https://github.com/monroews/CEE4530/blob/master/website/pptx/Work_on_Gas_Transfer_analysis.pptx?raw=true) | Acid Rain and ANC+ [example](https://github.com/monroews/CEE4530/blob/master/Examples/ANC.md) |
+| 03/04 |M | Reactor Characteristics |Photo waiver form [https://cornell.qualtrics.com/jfe/form/SV_0xsG5qh2VngG5vv] |
+| 03/06 |W |  [Reactor Characteristics](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html#prelab-questions) | 
 | 03/08 |F |  [Reactors Reflections](https://github.com/monroews/CEE4530/blob/master/website/pptx/Reactors_Reflections.pptx?raw=true) | Gas Transfer- |
 | 03/11 |M |  [Reactors](https://github.com/monroews/CEE4530/blob/master/website/pptx/Reactors.pptx?raw=true) |  |
-| 03/13 |W |  [Reactor Characteristics](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html#prelab-questions) | 
+| 03/13 |W |  [Reactor Characteristics](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html) |  |
 | 03/15 |F |  [Reactors Reflections](https://github.com/monroews/CEE4530/blob/master/website/pptx/Reactors_Reflections.pptx?raw=true) |  |
 | 03/18 |M |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) |  |
-| 03/20 |W |  [Adsorption](https://monroews.github.io/EnvEngLabTextbook/Adsorption/Adsorption.html) |  |
+| 03/20 |W |  [Adsorption](https://monroews.github.io/EnvEngLabTextbook/Adsorption/Adsorption.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Adsorption/Adsorption.html#prelab-questions) | 
 | 03/22 |F |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) | Reactors+ |
 | 03/25 |M |  [Project Ideas](https://github.com/monroews/CEE4530/blob/master/website/pptx/Project_Ideas.pptx?raw=true) |  |
 | 03/27 |W | Team project brainstorming | |
