@@ -4,12 +4,13 @@ All Lab reports must be submitted by [email](mailto:cee_4530@cornell.edu).
 * The markdown file name should be teamnumber_labtitle (Example 4_acidrain.md)
 * Only submit ONE file. That file must contain url links to images and data that are available online.
 * Use markdown formatting for everything except equations.
-* Include all data analysis in an Appendix at the bottom of the report.
+* Include all python data analysis in an Appendix at the bottom of the report.
 * Do not use html formatting.
 * Start with a title! `# my awesome title for this report`
 * List the authors of the report and the number of hours each author spent creating the report.
 * Use code provide in the aguaclara repository. Don't copy code! Instead use the code by using an import statement such as `import aguaclara.research.environmental_processes_analysis as epa`. Then you can use use code in epa by calling it `epa.ANC_open(3)`.
 * All calculations go in the report. The inputs for the report should be the measurements that you made in the lab. Thus measured flow rates and measured volumes are used to calculate the hydraulic residence time. Don't use a calculator to calculate values that you then enter into the python code!
+* Use past tense for reports! You did this experiment in the past and now you are documenting what you did.
 
 
 The Atom text editor will be used to analyze and document all experiment except the fundamentals lab.
@@ -25,7 +26,7 @@ Write a paragraph on the goals of the experiment. Why did you decide to do this 
 This is the section where you can present the equations that you will be using. Format the equations using Latex to create a beautiful report.
 
 ## Procedures
-Provide an overview of the methods that you used in your investigation. The best procedures give an overview of the method with an explanation of why you used those methods. There is no need to restate the step-by-step procedures as outlined in the lab manual: it is sufficient to cite the lab manual and include information on any deviations from the manual procedures. When method development is part of the laboratory exercise, a detailed description of the methods should be included. Methods and procedures need to be detailed enough so that one of your classmates could duplicate your work.
+Provide an overview of the methods that you used in your investigation. The best procedures give an overview of the method with an explanation of why you used those methods. There is no need to restate the step-by-step procedures as outlined in the lab manual: it is sufficient to cite the lab manual (use a link to the url) and include information on any deviations from the manual procedures. When method development is part of the laboratory exercise, a detailed description of the methods should be included. Methods and procedures need to be detailed enough so that one of your classmates could duplicate your work.
 
 ## Results and Discussion
 Present results in a clearly labeled format. Data analysis methods, equations, graphs, and tables should be presented in this section. The report text should refer to each equation, figure, and table. Include a table of relevant experimental parameters (e.g., measured flow rates, sample sizes, concentrations of reagents, etc.).
