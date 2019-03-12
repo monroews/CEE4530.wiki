@@ -13,7 +13,7 @@
 | 02/15 |F | work on Acid Rain and ANC lab |Acid Rain-  [Acid example](https://github.com/monroews/CEE4530/blob/master/Examples/Acid_rain.md) |
 | 02/18 |M |  [Gas Transfer](https://github.com/monroews/CEE4530/blob/master/website/pptx/Gas_Transfer.pptx?raw=true) |  |
 | 02/20 |W |  [Gas Transfer](https://monroews.github.io/EnvEngLabTextbook/Gas_Transfer/Gas_Transfer.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Gas_Transfer/Gas_Transfer.html#prelab-questions) | 
-| 02/22 |F | work on Acid Rain and ANC lab |[Team evaluation](https://goo.gl/forms/yqJnbvx4l2HRaWD93) |
+| 02/22 |F | no class |[Team evaluation](https://goo.gl/forms/yqJnbvx4l2HRaWD93) |
 | 02/25 |M | Break | |
 | 02/27 |W |  [Gas Transfer](https://monroews.github.io/EnvEngLabTextbook/Gas_Transfer/Gas_Transfer.html) |  |
 | 03/01 |F | Work on Gas Transfer analysis |Acid Rain and ANC+ [ANC example](https://github.com/monroews/CEE4530/blob/master/Examples/ANC.md) |
@@ -22,7 +22,7 @@
 | 03/08 |F |  [Reactor Characteristics](https://github.com/monroews/CEE4530/blob/master/website/pptx/Reactor_Characteristics.pptx?raw=true) | Gas Transfer-   [zipped data](https://github.com/monroews/CEE4530/raw/master/Examples/data/Aeration.zip) and [Gas transfer example](https://github.com/monroews/CEE4530/blob/master/Examples/Aeration.md) |
 | 03/11 |M |  [Reactor Reflections](https://github.com/monroews/CEE4530/blob/master/website/pptx/Reactor_Reflections.pptx?raw=true) | [reactor example](https://github.com/monroews/CEE4530/blob/master/Examples/reactor.md) |
 | 03/13 |W |  [Reactor Characteristics](https://monroews.github.io/EnvEngLabTextbook/Reactor_Characteristics/Reactor_Characteristics.html) |  |
-| 03/15 |F | Work on Reactor Lab | |
+| 03/15 |F | no class | |
 | 03/18 |M |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) |  |
 | 03/20 |W |  [Adsorption](https://monroews.github.io/EnvEngLabTextbook/Adsorption/Adsorption.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Adsorption/Adsorption.html#prelab-questions) | 
 | 03/22 |F |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) | Reactors+ |
