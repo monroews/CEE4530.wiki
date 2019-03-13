@@ -26,7 +26,9 @@ Write a paragraph on the goals of the experiment. Why did you decide to do this 
 This is the section where you can present the equations that you will be using. Format the equations using Latex to create a beautiful report.
 
 ## Procedures
-Provide an overview of the methods that you used in your investigation. The best procedures give an overview of the method with an explanation of why you used those methods. There is no need to restate the step-by-step procedures as outlined in the lab manual: it is sufficient to cite the lab manual (use a link to the url) and include information on any deviations from the manual procedures. When method development is part of the laboratory exercise, a detailed description of the methods should be included. Methods and procedures need to be detailed enough so that one of your classmates could duplicate your work.
+Provide an overview of the methods that you used in your investigation. The best procedures give an overview of the method with an explanation of why you used those methods. There is no need to restate the step-by-step procedures as outlined in the lab manual: it is sufficient to cite the lab manual (use a link to the url) and include information on any deviations from the manual procedures. When method development is part of the laboratory exercise, a detailed description of the methods should be included. Methods and procedures need to be detailed enough so that one of your classmates could duplicate your work. 
+
+Include the actual values that you measured for volumes, masses, flow rates, etc. For example, if the lab manual suggested 267 mL/min for the flow rate and you measured 310 mL/min, then you report the 310 mL/min in procedures. 
 
 ## Results and Discussion
 Present results in a clearly labeled format. Data analysis methods, equations, graphs, and tables should be presented in this section. The report text should refer to each equation, figure, and table. Include a table of relevant experimental parameters (e.g., measured flow rates, sample sizes, concentrations of reagents, etc.).
