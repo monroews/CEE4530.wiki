@@ -25,21 +25,21 @@
 | 03/15 |F | no class | |
 | 03/18 |M |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) |  |
 | 03/20 |W |  [Adsorption](https://monroews.github.io/EnvEngLabTextbook/Adsorption/Adsorption.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Adsorption/Adsorption.html#prelab-questions) | 
-| 03/22 |F |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) | Reactors+ |
+| 03/22 |F |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) |  |
 | 03/25 |M |  [Project Ideas](https://github.com/monroews/CEE4530/blob/master/website/pptx/Project_Ideas.pptx?raw=true) |  |
-| 03/27 |W | Team project brainstorming | |
-| 03/29 |F | Teams submit proposal |Adsorption- |
+| 03/27 |W | Team project brainstorming |Reactors+ |
+| 03/29 |F | Teams submit proposal | |
 | 04/01 |M | Spring break | |
 | 04/03 |W | Spring break | |
 | 04/05 |F | Spring break | |
 | 04/08 |M | Scientific Method | |
 | 04/10 |W | Team Research (meet in lab) |[Research Proposal](Research-Proposal) |
 | 04/12 |F | Team Research (meet in lab) | |
-| 04/15 |M | Team Research (meet in lab) |[Prelim](Prelim) |
-| 04/17 |W | Team Research (meet in lab) | |
+| 04/15 |M | Team Research (meet in lab) | |
+| 04/17 |W | Team Research (meet in lab) |Adsorption- |
 | 04/19 |F | Team Research (meet in lab) | |
 | 04/22 |M | Team Research (meet in lab) | |
-| 04/24 |W | Team Research (meet in lab) | |
+| 04/24 |W | Team Research (meet in lab) |[Prelim](Prelim) |
 | 04/26 |F | Team Research (meet in lab) | |
 | 04/29 |M | Team Research (meet in lab) | |
 | 05/01 |W | Team Research (meet in lab) | |
