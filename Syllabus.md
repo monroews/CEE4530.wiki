@@ -36,7 +36,7 @@
 | 04/10 |W | Team Research (meet in lab) |[Research Proposal](Research-Proposal) |
 | 04/12 |F | Team Research (meet in lab) | |
 | 04/15 |M | Team Research (meet in lab) | |
-| 04/17 |W | Team Research (meet in lab) |Adsorption- |
+| 04/17 |W | Team Research (meet in lab) |Adsorption- [Adsorption example](https://github.com/monroews/CEE4530/blob/master/Examples/Adsorption.md) |
 | 04/19 |F | Team Research (meet in lab) | |
 | 04/22 |M | Team Research (meet in lab) | |
 | 04/24 |W | Team Research (meet in lab) |[Prelim](Prelim) |
@@ -45,4 +45,4 @@
 | 05/01 |W | Team Research (meet in lab) | |
 | 05/03 |F | Team Research (meet in lab) | |
 | 05/06 |M | Team Research (meet in lab) | |
-TBD | Final presentations report due |Team Research+ |
+| 05/13 |M | Final presentations at 7 pm in HLS 206 |Team Research+ |
