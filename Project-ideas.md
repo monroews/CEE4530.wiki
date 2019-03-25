@@ -7,18 +7,6 @@ Gravity powered aerators use either water falling through air (with lots of spla
 * The downflow velocity should be high enough to prevent bubbles from escaping upward to create a fluidized bed of bubbles
 * Big question is whether the fluidized bed of air bubbles will be stable given that bubbles can collide and combine
 
-
 # Nutrient removal project (NRP)
 The NRP is an opportunity to design and build a sequencing batch reactor for treatment of wastewater. The NRP integrates what you learned about aeration with the use of states in ProCoDA to cycle a sequencing batch reactor through fill, aerate, settle, and drain. We will use a synthetic waste with known chemical oxygen demand and thus it will be possible to compare the measured oxygen consumption with the amount of waste water (and corresponding oxygen demand) that is treated.
 
-# High shear flocculator coupled with Rapid sand filtration (possibly have two teams working together on this)
-The big mystery for surface water treatment plants is what physical process is actually controlling the turbidity of the treated water. Cornell researchers have repeatedly obtained results that are consistent with the hypothesis that clay particles can only aggregate with other clay particles or perhaps with small aggregates of clay particles. Thus at the end of flocculation there are a small number of clay particles that are unable to aggregate because they are so far apart that it takes a long time for collisions. Flocculation slows as the number of primary particles decreases and it is impractical to make flocculators big enough to further reduce their concentration. This kinetic bottleneck is likely the reason why surface water treatment plants can't produce water with much less than 0.1 NTU after filtration.
-
-The goal of this research project is to explore a novel approach to flocculation that repeatedly exposes all of the flocs to a shear that is so high that flocs are broken down to a size of just a few clay particles. This will result in a high concentration of very tiny flocs that are hopefully small enough that clay particles can attach to them. One of the challenges is to develop an estimate of the shear required to prevent flocs from growing beyond a few (2-10?) primary particles. We will need to develop an estimate of the required shear and then design a tube flocculator to deliver that shear.
-
-A likely unintended benefit of this super high shear is that it may prevent deposition of the coagulant nanoparticles on the flocculator walls. This will result in more efficient use of coagulant.
-
-The second part of this project is to develop a method to test the effectiveness of the high shear flocculation. The proposed method is to send the flocculated water to a direct rapid sand filtration system and then measure the filtered water turbidity. Design and build a direct rapid sand filtration system to treat water with a turbidity of approximately 5 NTU.
-
-# Manifold hydraulics demonstration
-Flow distribution in manifolds is a confusing concept especially with the added complexity of pressure recovery in the manifold pipe that can result in the surprising result that the last (downstream) port has the highest flow rate. The goal for this project is to design an experimental apparatus that demonstrates flow distribution as a function of the ratio of total orifice area to manifold cross section.
