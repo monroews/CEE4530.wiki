@@ -1,5 +1,7 @@
 # Design a better reactor for aeration!
 
+[Projects from previous years](https://github.com/monroews/CEE4530/tree/master/Projects)
+
 Gravity powered aerators use either water falling through air (with lots of splashing into fine droplets) or jets of water falling into a pool of water so that the water jets carry bubbles of air into the water. In both cases the time during which the air and water phases are in contact is relatively brief. The goal is to design a reactor that has a downward water velocity that matches the bubble rise velocity so that the bubbles are kept in the water column for much longer time. The reactor could include both a tube that carries water down (at the correct velocity) and a upflow tube that returns water (and excess bubbles back to close to the original water level. The experiments could be conducted either with diffuser stones injecting air or with a jet of water that entrains air.
 
 * Invent a downflow fluidized air bubble reactor system. (calculate rise velocities of bubbles and set downflow velocity to prevent bubbles from rising. Use venturi at inlet of reactor to pull air into the stream of water. 
