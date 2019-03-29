@@ -28,7 +28,7 @@
 | 03/22 |F |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) |  |
 | 03/25 |M |  [Project Ideas](https://github.com/monroews/CEE4530/blob/master/website/pptx/Project_Ideas.pptx?raw=true) |  |
 | 03/27 |W | Team project brainstorming |Reactors+ |
-| 03/29 |F | Teams submit proposal | |
+| 03/29 |F | no class | |
 | 04/01 |M | Spring break | |
 | 04/03 |W | Spring break | |
 | 04/05 |F | Spring break | |
