@@ -34,7 +34,7 @@
 | 04/05 |F | Spring break | |
 | 04/08 |M | Scientific Method | |
 | 04/10 |W | Team Research (meet in lab) |[Research Proposal](Research-Proposal) |
-| 04/12 |F | Team Research (meet in lab) | |
+| 04/12 |F | Team Research (meet in lab) |[adsorption zipped data](https://github.com/monroews/CEE4530/raw/master/Examples/data/Adsorption.zip) |
 | 04/15 |M | Team Research (meet in lab) | |
 | 04/17 |W | Team Research (meet in lab) |Adsorption- [Adsorption example](https://github.com/monroews/CEE4530/blob/master/Examples/Adsorption.md) |
 | 04/19 |F | Team Research (meet in lab) | |
