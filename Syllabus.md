@@ -44,5 +44,5 @@
 | 04/29 |M | Team Research (meet in lab) | |
 | 05/01 |W | Team Research (meet in lab) |[Prelim](Prelim) due by midnight |
 | 05/03 |F | Team Research (meet in lab) | |
-| 05/06 |M | Team Research (meet in lab) | |
-| 05/13 |M | Final presentations at 7 pm in HLS 206 |Team Research+ |
+| 05/06 |M | Final presentations in HLS 362 1:25 to 3:25 | |
+| 05/13 |M | Research report due |Team Research+ |
