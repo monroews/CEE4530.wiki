@@ -39,7 +39,7 @@
 | 04/17 |W | Team Research (meet in lab) | |
 | 04/19 |F | Team Research (meet in lab) |Adsorption- [Adsorption example](https://github.com/monroews/CEE4530/blob/master/Examples/Adsorption.md) |
 | 04/22 |M | Team Research (meet in lab) | |
-| 04/24 |W | Team Research (meet in lab) |[Prelim](https://raw.githubusercontent.com/monroews/CEE4530/master/Prelim1-2019.md) assigned |
+| 04/24 |W | Team Research (meet in lab) |[Prelim](https://raw.githubusercontent.com/monroews/CEE4530/master/Prelim_2019.md) assigned |
 | 04/26 |F | Team Research (meet in lab) | |
 | 04/29 |M | Team Research (meet in lab) | |
 | 05/01 |W | Team Research (meet in lab) |[Prelim](Prelim) due by midnight |
