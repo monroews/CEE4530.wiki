@@ -1,4 +1,4 @@
-Create a brief, concise presentation that is no longer than 10 minutes. That will give us some time for questions and still be able to finish up in under 2 hours.
+Create a brief, concise presentation that is no longer than **8** minutes. That will give us some time for questions and still be able to finish up in under 2 hours.
 Use either PowerPoint or google slides.
 Tell a story of your research. Make it interesting. Make it professional and consider how you would make a presentation in a job setting. Put as little text on the slides as possible. Use images. Make those images big so we can all see them. The slide heading should be a summary sentence of the content in the slide. Avoid trivial animations. If you use an animation make it be useful for telling the story.
 
