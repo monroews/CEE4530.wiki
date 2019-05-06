@@ -8,6 +8,7 @@ All Lab reports must be submitted by [email](mailto:cee_4530@cornell.edu).
 * Do not use html formatting.
 * Start with a title! `# my awesome title for this report`
 * List the authors of the report and the number of hours each author spent creating the report.
+* Each team member writes one thing they did well and one thing they could improve as a reflection at the beginning of the report.
 * Use code provide in the aguaclara repository. Don't copy code! Instead use the code by using an import statement such as `import aguaclara.research.environmental_processes_analysis as epa`. Then you can use use code in epa by calling it `epa.ANC_open(3)`.
 * All calculations go in the report. The inputs for the report should be the measurements that you made in the lab. Thus measured flow rates and measured volumes are used to calculate the hydraulic residence time. Don't use a calculator to calculate values that you then enter into the python code!
 * Use past tense for reports! You did this experiment in the past and now you are documenting what you did.
