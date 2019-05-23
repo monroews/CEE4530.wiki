@@ -1,4 +1,4 @@
-The prelim will be a take home, open book, and open internet. You are only allowed to ask Monroe for assistance. You are not allowed to communicate with any of your classmates about the exam.
+The prelim will be a take home, open book, and open internet. You are only allowed to ask Monroe for assistance. All of your work on the exam must be your own.
 
 The prelim consists of 14 questions. 12 require calculations using python and 2 are multiple choice.
 
