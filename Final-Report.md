@@ -1,0 +1,1 @@
+The final research report should be structured like a full + lab report. 
