@@ -9,6 +9,7 @@
 * [[Lab Reports]]
 * [[Project ideas]]
 * [[Research Proposal]]
+* [[Final Report]]
 * [[Final Presentations]]
 * [[Prelim]]
 
