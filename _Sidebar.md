@@ -13,6 +13,6 @@
 * [[Prelim]]
 
 ## Resources
-* [Atom, Python, Github Tutorials](https://github.com/AguaClara/aguaclara_tutorial/wiki)
+* [Atom, Python, Github Tutorials](https://aguaclara.github.io/aguaclara_tutorial/index.html)
 * [AguaClara code base](https://github.com/AguaClara/aguaclara/blob/master/aguaclara/research/environmental_processes_analysis.py)
 * [[TA Manual]]
