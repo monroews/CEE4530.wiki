@@ -1,9 +1,8 @@
 # Teaching Assistants
 
-* [Lynn Li](mailto:ll643@cornell.edu)
+* [Meishen Liu](mailto:ml2649@cornell.edu)
 * [unknown](mailto:unknown@cornell.edu)
-For python assistance, you can also contact
-* [Hannah Si](mailto:hs649@cornell.edu)
+
 
 # Office Hours
 
