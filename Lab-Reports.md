@@ -1,20 +1,20 @@
 Laboratory reports and assignments are due by 12 noon on Friday the week after the laboratory exercise. Late laboratory reports will be accepted but will be docked 10%/day. Check your report before handing it in.
 
-All Lab reports must be submitted by [email](mailto:cee_3530@cornell.edu). 
-* The markdown file name shall be teamnumber_labtitle (Example *4_acidrain.md*)
-* Only submit ONE file. That file must contain url links to images and data that are available online.
+All Lab reports must be submitted by [email](mailto:cee_4530@cornell.edu). 
+* The file name shall be teamnumber_labtitle (Example *4_acidrain.ipynb*)
+* Only submit ONE file. That file must contain url links to data that is available online.
 * Use markdown formatting for everything except equations.
 * Include all python data analysis in an Appendix at the bottom of the report.
 * Do not use html formatting.
 * Start with a title! `# my awesome title for this report`
 * List the authors of the report and the number of hours each author spent creating the report.
 * Each team member writes one thing they did well and one thing they could improve as a reflection at the beginning of the report.
-* Use code provide in the aguaclara repository. Don't copy code! Instead use the code by using an import statement such as `import aguaclara.research.environmental_processes_analysis as epa`. Then you can use use code in epa by calling it `epa.ANC_open(3)`.
+* Use code provide in the aguaclara repository. Don't copy code! Instead use the code by using an import statement such as `import aguaclara as ac`. Then you can use use code by calling it `ac.ANC_open(3)`.
 * All calculations go in the report. The inputs for the report should be the measurements that you made in the lab. Thus measured flow rates and measured volumes are used to calculate the hydraulic residence time. Don't use a calculator to calculate values that you then enter into the python code!
 * Use past tense for reports! You did this experiment in the past and now you are documenting what you did.
 
 
-The Atom text editor will be used to analyze and document all experiment except the fundamentals lab.
+Colab notebooks will be used to analyze and document all experiment except the fundamentals lab.
 
 # Laboratory reports come in 3 flavors:
 
@@ -40,22 +40,22 @@ Make sure that responses to specific questions and data analysis requested in th
 
 ## See below for conclusions, suggestions, and appendix
 
-# Atom Data analysis only (-)
-Data analysis laboratory reports must include answers to all of the questions from the lab manual as well as the mandatory elements of conclusions, suggestions/comments, and good graphs. The report and graphs should be in a single well formatted Atom markdown document where you also use python for all required data analysis. For this report a "storyline" is not necessary. The answers to the questions can be in a list format.
+# Data analysis only (-)
+Data analysis laboratory reports must include answers to all of the questions from the lab manual as well as the mandatory elements of conclusions, suggestions/comments, and good graphs. The report and graphs should be in a single well formatted Colab notebook document where you also use python for all required data analysis. For this report a "storyline" is not necessary. The answers to the questions can be in a list format.
 
 ## Appendix
 Put all of the python code in the Appendix at the bottom of the report. Ideally make this one block of code with comments so that it can both be understood and be executed all at once.
 
-You can use the Lab Manual as an example of a well formatted document. The Atom reports should have similar formatting with the required python code.
+You can use the Lab Manual as an example of a well formatted document. The reports should have similar formatting with the required python code.
 
-# Spreadsheet and Atom Data analysis
+# Spreadsheet and Colab notebook Data analysis
 
 * Used for the Fundamentals lab. 
-* Submit both the data sheet and the atom markdown analysis file
+* Submit both the data sheet and the Colab notebook data analysis file
 * Use units on all numbers to help improve self documentation.
-* Do all calculations with units in Atom in an appendix at the bottom of the report..
-* Designate an area in the atom markdown sheet where all the constants are entered. Name the constants.
-* Use equations to logically show dependency. Don't type in numbers that should be calculated values..
+* Do all calculations with units in the Colab notebook in an appendix at the bottom of the report.
+* Designate an area in the python code where all the constants are entered. Name the constants.
+* Use equations to logically show dependency. Don't type in numbers that should be calculated values.
 
 All laboratory reports (all 3 flavors!) must include conclusions, suggestions/comments, appendix, and well formatted graphs!
 
@@ -86,7 +86,7 @@ Table captions	                  below table  above table
 * A common mistake of technical writers is to not include enough graphs, pictures, and drawings in their documents. These images are each worth many words. Use figures that are well labeled to provide information that would be hard to understand if only presented as text.
 * Learn to use Markdown to create simple formatting. Minimize special formatting of text. 
 * Make sure every sentence contributes to your report. Watch out for meaningless fluff! Practice the skill of making each sentence as concise as possible.
-* Enter equations using Latex. Online equation editors can help create the Latex code. 
+* Enter equations using Latex. [Online equation editors](https://www.codecogs.com/latex/eqneditor.php) can help create the Latex code. 
 * Make sure the figures have captions and that you refer to each figure in the text. Don't refer to them as graphs! Refer to them as Figures!
 * Place table captions above the table.
 * Make sure your graphs meet the guidelines (see below)!
