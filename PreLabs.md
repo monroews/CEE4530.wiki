@@ -1,1 +1,1 @@
-PreLab assignments
+Pre-Laboratory questions are due on Wednesday before the start of the laboratory exercise. Late pre-laboratory questions will not be accepted. These are to be done in teams in a Colab Notebook (download as an ipynb file) and submitted through [Canvas](https://canvas.cornell.edu/courses/11444/assignments).
