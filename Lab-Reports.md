@@ -1,6 +1,6 @@
 Laboratory reports and assignments are due by 12 noon on Friday the week after the laboratory exercise. Late laboratory reports will be accepted but will be docked 10%/day. Check your report before handing it in.
 
-All Lab reports must be submitted by [email](mailto:cee_4530@cornell.edu). 
+All assignments must be submitted using [Canvas](https://canvas.cornell.edu/courses/11444/assignments). 
 * The file name shall be teamnumber_labtitle (Example *4_acidrain.ipynb*)
 * Only submit ONE file. That file must contain url links to data that is available online.
 * Use markdown formatting for everything except equations.
