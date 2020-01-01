@@ -7,6 +7,7 @@
 
 ## [[Syllabus]]
 * [[Lab Reports]]
+* [[PreLabs]]
 * [[Project ideas]]
 * [[Research Proposal]]
 * [[Final Report]]
