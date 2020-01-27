@@ -18,9 +18,3 @@ All users of the Engineering laboratories and shops must receive the Chemical Sa
 * Under learning and certifications and the green circle, click completed
 * Click print certificate for EHS 2555 and EHS 2716 (perhaps print as pdf)
 * Submit the PDF through CANVAS
-
-## Check List
-* First and Last name with Cornell Net ID
-* Number that appears on your Cornell ID card
-* Proof of training 
-* Email all the above info to [cee_4530@cornell.edu](mailto:cee_4530@cornell.edu)
