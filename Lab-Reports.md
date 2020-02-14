@@ -44,7 +44,7 @@ Make sure that responses to specific questions and data analysis requested in th
 Data analysis laboratory reports must include answers to all of the questions from the lab manual as well as the mandatory elements of conclusions, suggestions/comments, and good graphs. The report and graphs should be in a single well formatted Colab notebook document where you also use python for all required data analysis. For this report a "storyline" is not necessary. The answers to the questions can be in a list format.
 
 ## Appendix
-Put all of the python code in the Appendix at the bottom of the report. Ideally make this one block of code with comments so that it can both be understood and be executed all at once.
+Put all of the python code in the Appendix at the bottom of the report. Include comments.
 
 You can use the Lab Manual as an example of a well formatted document. The reports should have similar formatting with the required python code.
 
