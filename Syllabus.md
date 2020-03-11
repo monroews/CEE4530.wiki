@@ -22,25 +22,25 @@
 | 03/06 |F |  [Adsorption](https://github.com/monroews/CEE4530/blob/master/website/pptx/Adsorption.pptx?raw=true) | Reactors+ |
 | 03/09 |M |  [Gas Transfer](https://github.com/monroews/CEE4530/blob/master/website/pptx/Gas_Transfer.pptx?raw=true) |  |
 | 03/11 |W |  [Gas Transfer](https://monroews.github.io/EnvEngLabTextbook/Gas_Transfer/Gas_Transfer.html) |  |
-| 03/13 |F | Gas Transfer |Adsorption- [Adsorption example](https://colab.research.google.com/github/monroews/CEE4530/blob/master/Examples/Adsorption.ipynb) |
-| 03/16 |M |  [Project Ideas](https://github.com/monroews/CEE4530/blob/master/website/pptx/Project_Ideas.pptx?raw=true) |  |
-| 03/18 |W |  [Team project brainstorming](https://monroews.github.io/EnvEngLabTextbook/Team_project_brainstorming/Team_project_brainstorming.html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Team_project_brainstorming/Team_project_brainstorming.html#prelab-questions) | 
-| 03/20 |F |  [Scientific Method](https://github.com/monroews/CEE4530/blob/master/website/pptx/Scientific_Method.pptx?raw=true) | Gas Transfer- [Gas transfer example](https://colab.research.google.com/github/monroews/CEE4530/blob/master/Examples/Aeration.ipynb) |
+| 03/13 |F | Project Ideas | |
+| 03/16 |M |  [Team Research (meet in lab)](https://github.com/monroews/CEE4530/blob/master/website/pptx/Team_Research_(meet_in_lab).pptx?raw=true) | [Research Proposal](Research-Proposal) |
+| 03/18 |W |  [Team Research (meet in lab)](https://monroews.github.io/EnvEngLabTextbook/Team_Research_(meet_in_lab)/Team_Research_(meet_in_lab).html) |  [Prelab](https://monroews.github.io/EnvEngLabTextbook/Team_Research_(meet_in_lab)/Team_Research_(meet_in_lab).html#prelab-questions) | 
+| 03/20 |F |  [Team Research (meet in lab)](https://github.com/monroews/CEE4530/blob/master/website/pptx/Team_Research_(meet_in_lab).pptx?raw=true) |  |
 | 03/23 |M |  [Team Research (meet in lab)](https://github.com/monroews/CEE4530/blob/master/website/pptx/Team_Research_(meet_in_lab).pptx?raw=true) |  |
 | 03/25 |W | Team Research (meet in lab) | |
-| 03/27 |F | Team Research (meet in lab) |[Research Proposal](Research-Proposal) |
+| 03/27 |F | Team Research (meet in lab) | |
 | 03/30 |M | Spring break | |
 | 04/01 |W | Spring break | |
 | 04/03 |F | Spring break | |
 | 04/06 |M | Team Research (meet in lab) | |
-| 04/08 |W | Team Research (meet in lab) |[Prelim](https://colab.research.google.com/github/monroews/CEE4530/blob/master/Prelim_2020.ipynb) assigned |
-| 04/10 |F | Team Research (meet in lab) |[Prelim](Prelim) due by midnight |
+| 04/08 |W | Team Research (meet in lab) | |
+| 04/10 |F | Team Research (meet in lab) |Adsorption- [Adsorption example](https://colab.research.google.com/github/monroews/CEE4530/blob/master/Examples/Adsorption.ipynb) |
 | 04/13 |M | Team Research (meet in lab) | |
 | 04/15 |W | Team Research (meet in lab) | |
-| 04/17 |F | Team Research (meet in lab) | |
+| 04/17 |F | Team Research (meet in lab) |Gas Transfer- [Gas transfer example](https://colab.research.google.com/github/monroews/CEE4530/blob/master/Examples/Aeration.ipynb) |
 | 04/20 |M | Team Research (meet in lab) | |
-| 04/22 |W | Team Research (meet in lab) | |
-| 04/24 |F | Team Research (meet in lab) | |
+| 04/22 |W | Team Research (meet in lab) |[Prelim](https://colab.research.google.com/github/monroews/CEE4530/blob/master/Prelim_2020.ipynb) assigned |
+| 04/24 |F | Team Research (meet in lab) |[Prelim](Prelim) due by midnight |
 | 04/27 |M | Team Research (meet in lab) | |
 | 04/29 |W | Team Research (meet in lab) | |
 | 05/01 |F | Team Research (meet in lab) | |
