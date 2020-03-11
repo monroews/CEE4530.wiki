@@ -1,4 +1,4 @@
-Write your research proposal in Atom. You can begin defining variables and calculating parameters as you design your proposed research. This research proposal can then evolve into your final report.
+Write your research proposal in Colab. You can begin defining variables and calculating parameters as you design your proposed research. This research proposal can then evolve into your final report. The Research Proposal will NOT be graded. It is meant to help you organize your thoughts about what experiments you want to conduct over the next 2 weeks.
 
 * Intro/context – What is the problem? Why is it important?
 * Objectives – What is the hypothesis? What will you do to test the hypothesis?
