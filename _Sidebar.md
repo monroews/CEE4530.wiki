@@ -6,6 +6,7 @@
 * [[Lab Access]]
 
 ## [[Syllabus]]
+* [[Onshape]]
 * [[Lab Reports]]
 * [[PreLabs]]
 * [[Project ideas]]
