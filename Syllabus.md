@@ -33,10 +33,10 @@
 | 04/01 |W | [zoom test](https://canvas.cornell.edu/courses/11444/external_tools/1346) | |
 | 04/03 |F | [zoom test](https://canvas.cornell.edu/courses/11444/external_tools/1346) | |
 | 04/06 |M |  [Online Intro](https://github.com/monroews/CEE4530/blob/master/website/pptx/Online_Intro.pptx?raw=true) |  |
-| 04/08 |W | Team Project | |
+| 04/08 |W | [CAD Basics](https://learn.onshape.com/catalog?labels=%5B%22Learning%20Pathways%22%5D&values=%5B%22CAD%20Basics%22%5D) | |
 | 04/10 |F | Team Project |Adsorption- [Adsorption example](https://colab.research.google.com/github/monroews/CEE4530/blob/master/Examples/Adsorption.ipynb) |
 | 04/13 |M | Team Project | |
-| 04/15 |W | Team Project | |
+| 04/15 |W | [Onshape Fundamentals](https://learn.onshape.com/catalog?labels=%5B%22Learning%20Pathways%22%5D&values=%5B%22Onshape%20Fundamentals%22%5D) | |
 | 04/17 |F | Team Project |Gas Transfer- [Gas transfer example](https://colab.research.google.com/github/monroews/CEE4530/blob/master/Examples/Aeration.ipynb) |
 | 04/20 |M | Team Project | |
 | 04/22 |W | Team Project |[Prelim](https://colab.research.google.com/github/monroews/CEE4530/blob/master/Prelim_2020.ipynb) assigned |
