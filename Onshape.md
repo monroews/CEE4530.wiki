@@ -18,5 +18,6 @@ My goals for all of us (including me!) in this Onshape project...
 
 ## Potential Projects
 * Part of a water or wastewater treatment plant
+* improve a design project that you are doing for another course (must let both professors know because you can't get credit for doing the same project in two courses). For those of you who are in 4590 you could do the CAD work in 4530 and the design work in 4590 and thus created a combined project that includes both design and CAD.
 * Laboratory apparatus used for one of the CEE 4530 experiments
 * Your idea here
