@@ -39,13 +39,13 @@
 | 04/15 |W | [Onshape Fundamentals](https://learn.onshape.com/catalog?labels=%5B%22Learning%20Pathways%22%5D&values=%5B%22Onshape%20Fundamentals%22%5D) | |
 | 04/17 |F | volunteers to present drawings |Gas Transfer- [Gas transfer example](https://colab.research.google.com/github/monroews/CEE4530/blob/master/Examples/Aeration.ipynb) |
 | 04/20 |M | Team Project | |
-| 04/22 |W | drawing presentations |[Prelim](https://colab.research.google.com/github/monroews/CEE4530/blob/master/Prelim_2020.ipynb) assigned |
-| 04/24 |F | Team Project |[Prelim](Prelim) due by midnight |
-#REF!
-#REF!
-#REF!
+| 04/22 |W | Team Project |Complete at least 5 of the tutorials |
+| 04/24 |F | drawing presentations | |
+| 04/27 |M | Team Project | |
+| 04/29 |W | Team Project |[Prelim](https://colab.research.google.com/github/monroews/CEE4530/blob/master/Prelim_2020.ipynb) assigned |
+| 05/01 |F | Team Project |[Prelim](Prelim) due by midnight |
 | 05/04 |M | Team Project | |
 | 05/06 |W | Team Project | |
 | 05/08 |F | Team Project | |
 | 05/11 |M | Team Project | |
-| 05/30 |S | Research report due and Final Presentations (Date TBD) | |
+| 05/30 |S | Final Presentations (Date TBD) | |
