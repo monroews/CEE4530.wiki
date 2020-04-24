@@ -47,5 +47,5 @@
 | 05/04 |M | Team meetings with Monroe this week | |
 | 05/06 |W | team project updates | |
 | 05/08 |F | Team meetings with Monroe this week | |
-| 05/11 |M | Team Project | |
+| 05/11 |M | Team breakout rooms | |
 | 05/30 |S | Final Presentations (Date TBD) | |
