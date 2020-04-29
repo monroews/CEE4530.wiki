@@ -42,7 +42,7 @@
 | 04/22 |W | team project selection and example of collaborative design |Complete at least 5 of the tutorials |
 | 04/24 |F | Team breakout rooms | |
 | 04/27 |M | one thing you learned in Onshape last week | |
-| 04/29 |W | work on prelim |[Prelim](https://colab.research.google.com/github/monroews/CEE4530/blob/master/Prelim_2020.ipynb) assigned |
+| 04/29 |W | work on prelim |[Prelim](https://colab.research.google.com/github/monroews/CEE4530/blob/master/Prelim_revised_2020.ipynb) assigned |
 | 05/01 |F | finish prelim |[Prelim](Prelim) due by midnight |
 | 05/04 |M | Team meetings with Monroe this week | |
 | 05/06 |W | team project updates | |
